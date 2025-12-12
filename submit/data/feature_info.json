@@ -1,0 +1,13 @@
+{
+  "feature_names": [
+    "BM",
+    "TM",
+    "IFR",
+    "WT",
+    "LI",
+    "OFF"
+  ],
+  "target_name": "FA",
+  "feature_count": 6,
+  "preprocessing_date": "2025-12-12 21:33:08"
+}

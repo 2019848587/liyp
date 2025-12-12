@@ -1,0 +1,11 @@
+{
+  "feature_names": [
+    "BM",
+    "TM",
+    "IFR",
+    "WT",
+    "LI",
+    "OFF"
+  ],
+  "target_name": "SFI"
+}
